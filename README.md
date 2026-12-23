@@ -1,59 +1,25 @@
-# InventarioApp
+# Inventory CRUD with Angular
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 19.1.6.
+Inventory front end built with Angular 19 to practice standalone components, routing and HTTP calls to a REST API.
 
-## Development server
+## What it does
 
-To start a local development server, run:
+- Lists the products with their price and stock.
+- Adds, edits and deletes products.
 
-```bash
-ng serve
-```
+## Routes
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+| Route | Screen |
+|---|---|
+| `/productos` | Product list |
+| `/agregar-producto` | New product |
+| `/editar-producto/:id` | Edit product |
 
-## Code scaffolding
-
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
-
-```bash
-ng generate component component-name
-```
-
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+## Run it
 
 ```bash
-ng generate --help
+npm install
+npm start
 ```
 
-## Building
-
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+It expects a REST API at `http://localhost:8080/inventario-app/productos`. The API is not part of this repository, and its address is in `src/app/producto.service.ts`.
